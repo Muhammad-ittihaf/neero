@@ -1,0 +1,269 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --PrimaryColor: #000000;
+    --PrimaryColor2: #808080;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin-bottom: 1rem;
+}
+
+img {
+    display: block;
+}
+
+body {
+    background-color: var(--PrimaryColor2);
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-inline: 1rem;
+}
+
+.header_wrap {
+    background-color: white;
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--PrimaryColor2);
+}
+
+.header_inner-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_inner-wrap img {
+    width: auto;
+    height: 50px;
+}
+
+.header_inner-wrap ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.header_inner-wrap ul a {
+    text-decoration: none;
+    color: var(--PrimaryColor);
+}
+
+.header_inner-wrap ul a:hover {
+    color: var(--PrimaryColor2);
+}
+
+.header_inner-btn {
+    text-decoration: none;
+    color: var(--PrimaryColor);
+    padding: .5rem 1.5rem;
+    border: 1px solid var(--PrimaryColor);
+    border-radius: .5rem;
+}
+
+.header_inner-btn:hover{
+    background-color: var(--PrimaryColor);
+    color: white;
+    font-style: italic;
+}
+
+.top_banner-wrap{
+    background: url(../img/top-banner.jpg);
+    width: 100%;
+    height: auto;
+    padding: 5rem;
+    background-size: cover;
+}
+
+.top_banner-inner {
+    text-align: center;
+    color: white;
+    font-family: cursive;
+}
+
+.svc_text {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.service_section {
+    padding: 4rem;
+}
+
+.service_cards-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cards {
+    --cardFlexVal: 33.333333%;
+    --cardsSpace: .5rem;
+    flex: var(--cardFlexVal);
+    max-width: var(--cardFlexVal);
+    padding-inline: var(--cardsSpace);
+    margin-bottom: calc(var(--cardsSpace) * 2);
+}
+
+.cards img {
+    width: 100%;
+    height: auto;
+}
+
+.cards figure {
+    background-color: white;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.cards figcaption {
+    padding: 2rem;
+}
+
+.cards figcaption a {
+    text-decoration: none;
+    color: blue;
+}
+
+.cards figcaption a:hover {
+    color: var(--PrimaryColor2);
+}
+
+.white_background-section {
+    background-color: white;
+    padding: 4rem;
+}
+
+.inner_white-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bottom_card {
+    --BottomcardFlexVal: 25%;
+    --BottomcardsSpace: .5rem
+    flex: var(--BottomcardFlexVal);
+    max-width: var(--BottomcardFlexVal);
+    text-align: center;
+    padding-inline: var(--BottomcardsSpace);
+}
+
+.bottom_card figcaption {
+    padding: 1rem;
+}
+
+.bottom_card img {
+    width: 80px;
+    height: auto;
+    margin: auto;
+}
+
+.footer_wrap {
+    padding: 4rem;
+}
+
+.footer_inner-wrap{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer_content figure{
+   display: flex;
+   flex-direction: row-reverse;
+}
+
+.footer_content figcaption{
+    padding: 2rem;
+}
+
+.footer_content img {
+    width: 50%;
+    height: auto;
+    border-radius: 2rem;
+    margin: 2rem;
+}
+
+.join_now-btn{
+    text-decoration: none;
+    color: var(--PrimaryColor);
+    padding: .5rem 1.5rem;
+    border: 1px solid var(--PrimaryColor);
+    border-radius: .5rem;
+}
+
+.join_now-btn:hover {
+    background-color: var(--PrimaryColor);
+    color: white;
+    font-style: italic;
+}
+
+.contact_us-btn {
+    text-decoration: none;
+    color: white;
+    padding: .5rem 1.5rem;
+    border-radius: .5rem;
+    background-color: var(--PrimaryColor);
+    border: 1px solid var(--PrimaryColor);
+}
+
+
+.contact_us-btn:hover{
+    color: var(--PrimaryColor2);
+    font-style: italic;
+}
+
+.footer_content a{
+    display: inline-block;
+    margin-bottom: .5rem;
+}
+
+@media (max-width: 991.78px) {
+    .cards {
+        --cardFlexVal: 50%;
+    }
+
+    .bottom_card {
+       --BottomcardFlexVal: 33.333333%
+    }
+
+    .footer_content figure {
+        flex-direction: column;
+    }
+
+            .footer_content figure img{
+        width: 75%;
+        height: auto;
+    }
+
+}
+
+
+@media (max-width: 767.98px) {
+    .cards {
+        --cardFlexVal: 100%;
+    }
+
+    .bottom_card {
+       --BottomcardFlexVal: 50%;
+    }
+
+    .footer_content figure {
+        flex-direction: column;
+    }
+
+        .footer_content figure img{
+        width: 100%;
+        height: auto;
+    }
+
+
+}
